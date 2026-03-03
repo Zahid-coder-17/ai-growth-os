@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Vector store (in-memory now — chroma_db for future use)
+chroma_db/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/node_modules/
+
+# Build artifacts
+frontend/build/
+
+# Test artifacts
+_test_import.py
+_import_test_output.txt
+*.webp
+
+# Pycache
+app/**/__pycache__/
